@@ -11,4 +11,6 @@ add_executable(Practices
         practice6.cpp
         practice7.cpp
         practice8.cpp
-        practice9.cpp)
+        practice9.cpp
+        practice10.cpp
+        practice11.cpp)

@@ -1,7 +1,7 @@
 struct ListNode {
     int val;
     ListNode* next;
-    ListNode(int x) : val(x), next(nullptr) {}
+    explicit ListNode(const int x) : val(x), next(nullptr) {}
 };
 
 ListNode* reverseList(ListNode* head) {
@@ -20,7 +20,7 @@ ListNode* reverseList(ListNode* head) {
 
 ListNode* middleNode(ListNode* head) {
     ListNode* slow = head;
-    ListNode* fast = head;
+    const ListNode* fast = head;
 
     while (fast != nullptr && fast->next != nullptr) {
         slow = slow->next;
@@ -32,9 +32,9 @@ ListNode* middleNode(ListNode* head) {
 bool isPalindrome(ListNode* head) {
     if (head == nullptr || head->next == nullptr) return true;
 
-    ListNode* mid = middleNode(head);
-    ListNode* secondHalf = reverseList(mid->next);
-    ListNode* firstHalf = head;
+    const ListNode* mid = middleNode(head);
+    const ListNode* secondHalf = reverseList(mid->next);
+    const ListNode* firstHalf = head;
 
     while (secondHalf != nullptr) {
         if (firstHalf -> val != secondHalf -> val) return false;

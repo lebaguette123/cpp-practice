@@ -13,4 +13,6 @@ add_executable(Practices
         practice8.cpp
         practice9.cpp
         practice10.cpp
-        practice11.cpp)
+        practice11.cpp
+        DisjointSetUnion.hpp
+        practice11-2.cpp)
